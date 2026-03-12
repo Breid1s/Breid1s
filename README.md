@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hola, soy Rodrigo Brevis 👋
 
-<!--
-**Breid1s/Breid1s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador de software enfocado en desarrollo web, móvil y cloud.
 
-Here are some ideas to get you started:
+Actualmente trabajo con tecnologías como React, TypeScript, React Native, Expo, AWS, Node.js, Spring Boot y bases de datos relacionales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí
+
+- 💻 Desarrollador enfocado en aplicaciones web y móviles
+- ☁️ Interesado en arquitectura cloud y soluciones escalables
+- 📱 Experiencia con React Native y Expo
+- 🛠️ Trabajo con frontend, backend e integración de servicios
+- 🌱 Actualmente fortaleciendo mi portafolio con proyectos personales
+
+## Tecnologías
+
+- Frontend: React, TypeScript, Next.js
+- Mobile: React Native, Expo
+- Backend: Node.js, Spring Boot
+- Cloud: AWS
+- Base de datos: PostgreSQL, MySQL, Supabase
+
+## Proyectos personales
+
+### Gestor de gastos
+Aplicación web para registrar ingresos, gastos y categorías, con dashboard y reportes básicos.
+
+### Portafolio técnico
+Sitio personal para mostrar proyectos, experiencia, stack tecnológico y formas de contacto.
+
+### App móvil futura
+Versión móvil de algunos proyectos personales usando React Native y Expo.
+
+## Actualmente
+
+- Construyendo proyectos personales para mi portafolio
+- Mejorando buenas prácticas de arquitectura y testing
+- Aprendiendo y reforzando habilidades en cloud y desarrollo mobile
+
+## Contacto
+
+- LinkedIn: [LinkedIn](https://linkedin.com/in/rodrigo-brevis-cofré-612313236)
+- GitHub: [GitHub](https://github.com/Breid1s)
