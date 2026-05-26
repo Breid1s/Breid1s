@@ -1,43 +1,132 @@
-# Hola, soy Rodrigo Brevis 👋
+# 👋 Hola, soy Rodrigo Brevis
 
-Desarrollador de software enfocado en desarrollo web, móvil y cloud.
+Consultor IA, Big Data - BI e Ingeniero Informático enfocado en desarrollo cloud, arquitecturas serverless, integración de datos y soluciones basadas en inteligencia artificial.
 
-Actualmente trabajo con tecnologías como React, TypeScript, React Native, Expo, AWS, Node.js, Spring Boot y bases de datos relacionales.
+---
 
-## Sobre mí
+## 🚀 Tecnologías y Herramientas
 
-- 💻 Desarrollador enfocado en aplicaciones web y móviles
-- ☁️ Interesado en arquitectura cloud y soluciones escalables
-- 📱 Experiencia con React Native y Expo
-- 🛠️ Trabajo con frontend, backend e integración de servicios
-- 🌱 Actualmente fortaleciendo mi portafolio con proyectos personales
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,react,nextjs,nodejs,python,java,typescript,docker,postgres,mysql,git,github" />
+</p>
 
-## Tecnologías
+---
 
-- Frontend: React, TypeScript, Next.js
-- Mobile: React Native, Expo
-- Backend: Node.js, Spring Boot
-- Cloud: AWS
-- Base de datos: PostgreSQL, MySQL, Supabase
+### ☁️ Cloud e Infraestructura
 
-## Proyectos personales
+#### AWS
+- Lambda
+- API Gateway
+- Cognito
+- RDS
+- S3
+- CloudWatch
+- EventBridge
+- Step Functions
+- Systems Manager Parameter Store
 
-### Gestor de gastos
-Aplicación web para registrar ingresos, gastos y categorías, con dashboard y reportes básicos.
+#### Azure
+- Azure Data Factory
+- Azure Data Lake
+- Azure AI Services
+- Databricks
 
-### Portafolio técnico
-Sitio personal para mostrar proyectos, experiencia, stack tecnológico y formas de contacto.
+---
 
-### App móvil futura
-Versión móvil de algunos proyectos personales usando React Native y Expo.
+### 💻 Desarrollo Backend
 
-## Actualmente
+- Node.js
+- Python
+- Java
+- APIs REST
+- Arquitectura Serverless
+- Microservicios
 
-- Construyendo proyectos personales para mi portafolio
-- Mejorando buenas prácticas de arquitectura y testing
-- Aprendiendo y reforzando habilidades en cloud y desarrollo mobile
+---
 
-## Contacto
+### 🌐 Frontend y Desarrollo Mobile
 
-- LinkedIn: [LinkedIn](https://linkedin.com/in/rodrigo-brevis-cofré-612313236)
-- GitHub: [GitHub](https://github.com/Breid1s)
+- React
+- Next.js
+- TypeScript
+- React Native
+- Expo
+
+---
+
+### 📊 Datos y BI
+
+- SQL
+- PostgreSQL
+- MySQL
+- Procesos ETL / ELT
+- Modelado de Datos
+- Análisis de Datos
+
+---
+
+### 🛠️ Herramientas y DevOps
+
+- Git
+- GitHub
+- Docker
+- SST
+- Turborepo
+- Supabase
+- Jest
+- Figma
+
+---
+
+## 📜 Certificaciones
+
+<p align="center">
+  <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/" target="_blank">
+    <img 
+      src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" 
+      alt="Azure AI Fundamentals"
+      width="140"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <b>Microsoft Certified: Azure AI Fundamentals (AI-900)</b>
+</p>
+
+---
+
+## 📌 Áreas de Interés
+
+- Inteligencia Artificial
+- Big Data
+- Ingeniería de Datos
+- Cloud Computing
+- BI & Analytics
+- Arquitecturas Serverless
+- Desarrollo Mobile
+- Desarrollo Web
+
+---
+
+## 🌱 Actualmente Aprendiendo
+
+- Ingeniería de Datos Avanzada
+- Observabilidad y Monitoreo Cloud
+- Aplicaciones impulsadas por IA
+- Sistemas Serverless Escalables
+
+---
+
+## 📫 Contacto
+
+- GitHub: [@rodrigo1brevis](https://github.com/rodrigo1brevis)
+- Email: rodrigo1brevis@gmail.com
+
+---
+
+## 🚀 Tecnologías Destacadas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,react,nextjs,nodejs,python,docker,postgres,mysql" />
+</p>
